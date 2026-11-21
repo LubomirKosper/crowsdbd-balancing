@@ -1,8 +1,8 @@
 {
 	"Name": "Entity Trials - Season II",
-	"Version": 1794851529,
+	"Version": 1795299606,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "Entity Trials - Season II\n\nKaždý perk smí být použit POUZE JEDNOU. \n\nUpozorňujeme, že každý killer je zařazen do určité třídy (tieru). Obecná pravidla balancingu platí pro všechny killery. Každá třída navíc obsahuje specifická pravidla balancingu, která se vztahují na všechny killery v dané třídě. A konečně, jednotlivé stránky pro každého killera obsahují informace o povolených mapách, addonech, offeringech a itemech, včetně individuálních zákazů pro daného killera.\n\nKiller si musí vybrat kde bude basement.\n\nPříklad – Blight: Obecný balancing + Tier 1 balancing + Blight Individuální balancing.\n",
+	"GlobalNotes": "Entity Trials - Season II\n\nKaždý perk smí být použit POUZE JEDNOU. \n\nUpozorňujeme, že každý killer je zařazen do určité třídy (tieru). Obecná pravidla balancingu platí pro všechny killery. Každá třída navíc obsahuje specifická pravidla balancingu, která se vztahují na všechny killery v dané třídě. A konečně, jednotlivé stránky pro každého killera obsahují informace o povolených mapách, addonech, offeringech a itemech, včetně individuálních zákazů pro daného killera.\n\nKiller si musí vybrat kde bude basement.\n\nPříklad – Blight: Obecný balancing + Tier 1 balancing + Blight Individuální balancing.\n\nDramaturgy: Predmety získané z perku musia byť okamžite položené na zem.\n\nPharmacy: Hráč s týmto perkom môže otvoriť truhlu a vziať si lekárničku (Med-Kit).",
 	"Tiers": [
 		{
 			"Name": "General",
@@ -46,6 +46,7 @@
 				"68",
 				"69",
 				"70",
+				"72",
 				"74",
 				"295",
 				"77",
@@ -1367,21 +1368,17 @@
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"1",
-				"8",
 				"13",
 				"21",
 				"60",
 				"246",
 				"34",
 				"38",
-				"39",
 				"43",
 				"261",
 				"50",
-				"54",
 				"57",
 				"62",
-				"65",
 				"72",
 				"76",
 				"80",
@@ -1395,12 +1392,7 @@
 				"36"
 			],
 			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [
-				"8",
-				"39",
-				"54",
-				"65"
-			],
+			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
@@ -1706,8 +1698,7 @@
 			"KillerIndvPerkBans": [
 				"132",
 				"170",
-				"181",
-				"220"
+				"181"
 			],
 			"KillerComboPerkBans": [
 				[
@@ -1722,9 +1713,7 @@
 				"275"
 			],
 			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [
-				"220"
-			],
+			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [
 				4,
