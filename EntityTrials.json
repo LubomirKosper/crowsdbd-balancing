@@ -1,6 +1,6 @@
 {
 	"Name": "Entity Trials - Season II",
-	"Version": 1795299606,
+	"Version": 1796108573,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Entity Trials - Season II\n\nKaždý perk smí být použit POUZE JEDNOU. \n\nUpozorňujeme, že každý killer je zařazen do určité třídy (tieru). Obecná pravidla balancingu platí pro všechny killery. Každá třída navíc obsahuje specifická pravidla balancingu, která se vztahují na všechny killery v dané třídě. A konečně, jednotlivé stránky pro každého killera obsahují informace o povolených mapách, addonech, offeringech a itemech, včetně individuálních zákazů pro daného killera.\n\nKiller si musí vybrat kde bude basement.\n\nPříklad – Blight: Obecný balancing + Tier 1 balancing + Blight Individuální balancing.\n\nDramaturgy: Predmety získané z perku musia byť okamžite položené na zem.\n\nPharmacy: Hráč s týmto perkom môže otvoriť truhlu a vziať si lekárničku (Med-Kit).",
 	"Tiers": [
@@ -2139,8 +2139,8 @@
 		},
 		{
 			"Name": "The Onryo",
-			"KillerNotes": "",
-			"IsDisabled": true,
+			"KillerNotes": "Náhrada za killera The Dredge.",
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
@@ -2153,13 +2153,44 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"1",
+				"8",
+				"13",
+				"21",
+				"60",
+				"246",
+				"34",
+				"38",
+				"39",
+				"43",
+				"261",
+				"50",
+				"54",
+				"57",
+				"61",
+				"62",
+				"65",
+				"72",
+				"76",
+				"80",
+				"85",
+				"89",
+				"92",
+				"102",
+				"109",
+				"121",
+				"127",
+				"36"
+			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
+			"AddonTiersBanned": [
+				4
+			],
 			"IndividualAddonBans": [],
 			"ItemWhitelist": [],
 			"AddonWhitelist": {
@@ -3363,6 +3394,64 @@
 		},
 		{
 			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [
+				2,
+				5,
+				18
+			],
+			"KillerOfferings": [
+				0,
+				1
+			]
+		},
+		{
+			"Name": "The Terrifier",
 			"KillerNotes": "",
 			"IsDisabled": true,
 			"Map": [
